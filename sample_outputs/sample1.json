@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "file_name": "sample1.docx",
+    "file_type": "docx",
+    "size_bytes": 36802,
+    "pages": 1,
+    "extraction_confidence": 0.85,
+    "extra": {}
+  },
+  "pages": [
+    {
+      "number": 1,
+      "text": "Sample DOCX\nThis is a sample paragraph in a DOCX file."
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "n_rows": 3,
+      "n_cols": 2,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Header A"
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Header B"
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Row1Col1"
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "Row1Col2"
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Row2Col1"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "Row2Col2"
+        }
+      ],
+      "source": "docx",
+      "confidence": 0.85
+    }
+  ]
+}

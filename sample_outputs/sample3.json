@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "file_name": "sample3.xlsx",
+    "file_type": "xlsx",
+    "size_bytes": 5443,
+    "pages": 1,
+    "extraction_confidence": 0.9,
+    "extra": {
+      "sheets": [
+        "Sheet1"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "number": 1,
+      "text": "Sheet: Sheet1"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "n_rows": 3,
+      "n_cols": 2,
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Alpha"
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "10"
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Beta"
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "20"
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Gamma"
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "30"
+        }
+      ],
+      "source": "pandas",
+      "confidence": 0.9
+    }
+  ]
+}

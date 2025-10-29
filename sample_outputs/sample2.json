@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "file_name": "sample2.png",
+    "file_type": "image",
+    "size_bytes": 1090,
+    "pages": 1,
+    "extraction_confidence": 0.3,
+    "extra": {
+      "ocr_used": false
+    }
+  },
+  "pages": [
+    {
+      "number": 1,
+      "text": ""
+    }
+  ],
+  "tables": []
+}

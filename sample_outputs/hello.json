@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "file_name": "hello.txt",
+    "file_type": "txt",
+    "size_bytes": 46,
+    "pages": 1,
+    "extraction_confidence": 0.95,
+    "extra": {}
+  },
+  "pages": [
+    {
+      "number": 1,
+      "text": "Hello Exituity!\\nThis is a tiny text sample.\\n"
+    }
+  ],
+  "tables": []
+}
